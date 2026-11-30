@@ -1,6 +1,15 @@
 {
   "briefings": [
     {
+      "date": "2026-11-30",
+      "headline": "깐마늘이 일주일 새 7.7% 내려 최근 1년 중 싼 편이고, 양파는 16.3% 올랐습니다.",
+      "verified": true,
+      "is_mock": false,
+      "backfilled": false,
+      "generated_at": "2026-11-30T18:12:23+09:00",
+      "file": "2026-11-30.json"
+    },
+    {
       "date": "2026-11-27",
       "headline": "깐마늘 5.6% 내렸고 배추 13.5% 올랐습니다",
       "verified": true,
@@ -316,5 +325,5 @@
       "file": "2026-10-01.json"
     }
   ],
-  "updated_at": "2026-11-27T18:13:03+09:00"
+  "updated_at": "2026-11-30T18:12:23+09:00"
 }
