@@ -1,0 +1,3823 @@
+{
+  "schema_version": 1,
+  "is_mock": false,
+  "backfilled": false,
+  "date": "2026-12-01",
+  "survey_date": "2026-12-01",
+  "generated_at": "2026-12-02T01:46:48+09:00",
+  "headline": "양파가 일주일 새 17.9% 올랐습니다.",
+  "sections": {
+    "rising": [
+      {
+        "item": "양파",
+        "kind": "양파",
+        "unit": "1kg",
+        "price": 2100.0,
+        "change_1w_pct": 17.9,
+        "base_1w_date": "2026-11-24",
+        "change_1y_pct": 11.3,
+        "vs_normal_pct": -6.8,
+        "comment": "평년보다 6.8% 저렴합니다. 작년 이맘때보다 11.3% 높습니다.",
+        "cause": null,
+        "season": {
+          "low_season": false,
+          "month_vs_year_avg_pct": -4.3,
+          "cheapest_months": [
+            6,
+            7,
+            11
+          ],
+          "years": [
+            2023,
+            2024,
+            2025
+          ]
+        },
+        "nutrition": {
+          "base": "100g",
+          "values": [
+            {
+              "name": "열량",
+              "value": "29",
+              "unit": "kcal"
+            },
+            {
+              "name": "단백질",
+              "value": "0.96",
+              "unit": "g"
+            },
+            {
+              "name": "식이섬유",
+              "value": "1.6",
+              "unit": "g"
+            },
+            {
+              "name": "비타민C",
+              "value": "4.93",
+              "unit": "mg"
+            },
+            {
+              "name": "칼륨",
+              "value": "148",
+              "unit": "mg"
+            }
+          ],
+          "food_name": "양파_생것",
+          "source": "농촌진흥청(국가표준식품성분표)",
+          "reference_date": "2025-12-23"
+        },
+        "year": {
+          "cheaper_days_pct": 68,
+          "avg": 2005,
+          "min": 1537.0,
+          "max": 2423.0,
+          "days": 244,
+          "since": "2025-12-02"
+        }
+      },
+      {
+        "item": "애호박",
+        "kind": "애호박",
+        "unit": "1개",
+        "price": 1698.0,
+        "change_1w_pct": 13.6,
+        "base_1w_date": "2026-11-24",
+        "change_1y_pct": 11.6,
+        "vs_normal_pct": 17.8,
+        "comment": "평년보다 17.8% 비쌉니다. 작년 이맘때보다 11.6% 높습니다.",
+        "cause": null,
+        "season": {
+          "low_season": false,
+          "month_vs_year_avg_pct": -4.2,
+          "cheapest_months": [
+            5,
+            6,
+            7
+          ],
+          "years": [
+            2023,
+            2024,
+            2025
+          ]
+        },
+        "nutrition": {
+          "base": "100g",
+          "values": [
+            {
+              "name": "열량",
+              "value": "22",
+              "unit": "kcal"
+            },
+            {
+              "name": "단백질",
+              "value": "1.07",
+              "unit": "g"
+            },
+            {
+              "name": "식이섬유",
+              "value": "2.2",
+              "unit": "g"
+            },
+            {
+              "name": "비타민C",
+              "value": "3.11",
+              "unit": "mg"
+            },
+            {
+              "name": "칼륨",
+              "value": "224",
+              "unit": "mg"
+            }
+          ],
+          "food_name": "호박_애호박_생것",
+          "source": "농촌진흥청(국가표준식품성분표)",
+          "reference_date": "2025-12-23"
+        },
+        "year": {
+          "cheaper_days_pct": 64,
+          "avg": 1588,
+          "min": 827.0,
+          "max": 2851.0,
+          "days": 244,
+          "since": "2025-12-02"
+        }
+      },
+      {
+        "item": "감자",
+        "kind": "수미(노지)",
+        "unit": "100g",
+        "price": 352.0,
+        "change_1w_pct": 11.0,
+        "base_1w_date": "2026-11-24",
+        "change_1y_pct": -10.2,
+        "vs_normal_pct": -7.1,
+        "comment": "평년보다 7.1% 저렴합니다. 작년 이맘때보다 10.2% 낮습니다.",
+        "cause": null,
+        "season": {
+          "low_season": false,
+          "month_vs_year_avg_pct": -3.3,
+          "cheapest_months": [
+            7,
+            8,
+            9
+          ],
+          "years": [
+            2023,
+            2024,
+            2025
+          ]
+        },
+        "nutrition": {
+          "base": "100g",
+          "values": [
+            {
+              "name": "열량",
+              "value": "70",
+              "unit": "kcal"
+            },
+            {
+              "name": "단백질",
+              "value": "1.93",
+              "unit": "g"
+            },
+            {
+              "name": "식이섬유",
+              "value": "1.7",
+              "unit": "g"
+            },
+            {
+              "name": "비타민C",
+              "value": "4.47",
+              "unit": "mg"
+            },
+            {
+              "name": "칼륨",
+              "value": "335",
+              "unit": "mg"
+            }
+          ],
+          "food_name": "감자_수미_생것",
+          "source": "농촌진흥청(국가표준식품성분표)",
+          "reference_date": "2025-12-23"
+        },
+        "year": {
+          "cheaper_days_pct": 50,
+          "avg": 364,
+          "min": 262.0,
+          "max": 467.0,
+          "days": 233,
+          "since": "2025-12-02"
+        }
+      }
+    ],
+    "falling": [],
+    "vs_normal": {
+      "expensive": [
+        {
+          "item": "풋고추",
+          "vs_normal_pct": 27.8
+        },
+        {
+          "item": "시금치",
+          "vs_normal_pct": 26.8
+        },
+        {
+          "item": "당근",
+          "vs_normal_pct": 23.0
+        },
+        {
+          "item": "상추",
+          "vs_normal_pct": 21.8
+        },
+        {
+          "item": "애호박",
+          "vs_normal_pct": 17.8
+        },
+        {
+          "item": "쌀(20kg)",
+          "vs_normal_pct": 12.4
+        },
+        {
+          "item": "양배추",
+          "vs_normal_pct": 10.8
+        },
+        {
+          "item": "돼지 삼겹살",
+          "vs_normal_pct": 10.4
+        }
+      ],
+      "cheap": [
+        {
+          "item": "배추",
+          "vs_normal_pct": -30.8
+        },
+        {
+          "item": "토마토",
+          "vs_normal_pct": -30.4
+        },
+        {
+          "item": "사과",
+          "vs_normal_pct": -29.0
+        },
+        {
+          "item": "대파",
+          "vs_normal_pct": -15.4
+        }
+      ]
+    }
+  },
+  "items": [
+    {
+      "item": "쌀(20kg)",
+      "kind": "20kg",
+      "unit": "20kg",
+      "price": 63516.0,
+      "change_1w_pct": 0.2,
+      "base_1w_date": "2026-11-24",
+      "change_1y_pct": 1.7,
+      "vs_normal_pct": 12.4,
+      "comment": null,
+      "cause": null,
+      "season": {
+        "low_season": false,
+        "month_vs_year_avg_pct": 5.2,
+        "cheapest_months": [
+          1,
+          3,
+          4
+        ],
+        "years": [
+          2023,
+          2024,
+          2025
+        ]
+      },
+      "nutrition": null,
+      "year": null
+    },
+    {
+      "item": "감자",
+      "kind": "수미(노지)",
+      "unit": "100g",
+      "price": 352.0,
+      "change_1w_pct": 11.0,
+      "base_1w_date": "2026-11-24",
+      "change_1y_pct": -10.2,
+      "vs_normal_pct": -7.1,
+      "comment": null,
+      "cause": null,
+      "season": {
+        "low_season": false,
+        "month_vs_year_avg_pct": -3.3,
+        "cheapest_months": [
+          7,
+          8,
+          9
+        ],
+        "years": [
+          2023,
+          2024,
+          2025
+        ]
+      },
+      "nutrition": null,
+      "year": null
+    },
+    {
+      "item": "고구마",
+      "kind": "밤",
+      "unit": "1kg",
+      "price": 5008.0,
+      "change_1w_pct": -1.3,
+      "base_1w_date": "2026-11-24",
+      "change_1y_pct": 13.9,
+      "vs_normal_pct": 0.0,
+      "comment": null,
+      "cause": null,
+      "season": {
+        "low_season": true,
+        "month_vs_year_avg_pct": -5.9,
+        "cheapest_months": [
+          1,
+          11,
+          12
+        ],
+        "years": [
+          2023,
+          2024,
+          2025
+        ]
+      },
+      "nutrition": null,
+      "year": null
+    },
+    {
+      "item": "배추",
+      "kind": "가을",
+      "unit": "1포기",
+      "price": 2632.0,
+      "change_1w_pct": 11.0,
+      "base_1w_date": "2026-11-24",
+      "change_1y_pct": -39.9,
+      "vs_normal_pct": -30.8,
+      "comment": null,
+      "cause": null,
+      "season": {
+        "low_season": true,
+        "month_vs_year_avg_pct": -15.0,
+        "cheapest_months": [
+          1,
+          2,
+          6
+        ],
+        "years": [
+          2023,
+          2024,
+          2025
+        ]
+      },
+      "nutrition": null,
+      "year": null
+    },
+    {
+      "item": "양배추",
+      "kind": "양배추",
+      "unit": "1포기",
+      "price": 3966.0,
+      "change_1w_pct": -6.7,
+      "base_1w_date": "2026-11-24",
+      "change_1y_pct": 3.7,
+      "vs_normal_pct": 10.8,
+      "comment": null,
+      "cause": null,
+      "season": {
+        "low_season": true,
+        "month_vs_year_avg_pct": -7.1,
+        "cheapest_months": [
+          6,
+          7,
+          12
+        ],
+        "years": [
+          2023,
+          2024,
+          2025
+        ]
+      },
+      "nutrition": null,
+      "year": null
+    },
+    {
+      "item": "무",
+      "kind": "가을",
+      "unit": "1개",
+      "price": 1894.0,
+      "change_1w_pct": 2.6,
+      "base_1w_date": "2026-11-24",
+      "change_1y_pct": -20.1,
+      "vs_normal_pct": -9.6,
+      "comment": null,
+      "cause": null,
+      "season": {
+        "low_season": false,
+        "month_vs_year_avg_pct": -2.4,
+        "cheapest_months": [
+          1,
+          6,
+          11
+        ],
+        "years": [
+          2023,
+          2024,
+          2025
+        ]
+      },
+      "nutrition": null,
+      "year": null
+    },
+    {
+      "item": "대파",
+      "kind": "대파",
+      "unit": "1kg",
+      "price": 2726.0,
+      "change_1w_pct": 9.6,
+      "base_1w_date": "2026-11-24",
+      "change_1y_pct": -16.2,
+      "vs_normal_pct": -15.4,
+      "comment": null,
+      "cause": null,
+      "season": {
+        "low_season": false,
+        "month_vs_year_avg_pct": 19.2,
+        "cheapest_months": [
+          4,
+          5,
+          6
+        ],
+        "years": [
+          2023,
+          2024,
+          2025
+        ]
+      },
+      "nutrition": null,
+      "year": null
+    },
+    {
+      "item": "양파",
+      "kind": "양파",
+      "unit": "1kg",
+      "price": 2100.0,
+      "change_1w_pct": 17.9,
+      "base_1w_date": "2026-11-24",
+      "change_1y_pct": 11.3,
+      "vs_normal_pct": -6.8,
+      "comment": null,
+      "cause": null,
+      "season": {
+        "low_season": false,
+        "month_vs_year_avg_pct": -4.3,
+        "cheapest_months": [
+          6,
+          7,
+          11
+        ],
+        "years": [
+          2023,
+          2024,
+          2025
+        ]
+      },
+      "nutrition": null,
+      "year": null
+    },
+    {
+      "item": "깐마늘",
+      "kind": "깐마늘(국산)",
+      "unit": "1kg",
+      "price": 11910.0,
+      "change_1w_pct": -0.1,
+      "base_1w_date": "2026-11-24",
+      "change_1y_pct": 12.0,
+      "vs_normal_pct": 5.3,
+      "comment": null,
+      "cause": null,
+      "season": {
+        "low_season": false,
+        "month_vs_year_avg_pct": -3.8,
+        "cheapest_months": [
+          9,
+          11,
+          12
+        ],
+        "years": [
+          2023,
+          2024,
+          2025
+        ]
+      },
+      "nutrition": null,
+      "year": null
+    },
+    {
+      "item": "오이",
+      "kind": "가시계통",
+      "unit": "10개",
+      "price": 13790.0,
+      "change_1w_pct": 0.2,
+      "base_1w_date": "2026-11-24",
+      "change_1y_pct": 2.7,
+      "vs_normal_pct": 7.9,
+      "comment": null,
+      "cause": null,
+      "season": {
+        "low_season": false,
+        "month_vs_year_avg_pct": 6.4,
+        "cheapest_months": [
+          5,
+          6,
+          7
+        ],
+        "years": [
+          2023,
+          2024,
+          2025
+        ]
+      },
+      "nutrition": null,
+      "year": null
+    },
+    {
+      "item": "애호박",
+      "kind": "애호박",
+      "unit": "1개",
+      "price": 1698.0,
+      "change_1w_pct": 13.6,
+      "base_1w_date": "2026-11-24",
+      "change_1y_pct": 11.6,
+      "vs_normal_pct": 17.8,
+      "comment": null,
+      "cause": null,
+      "season": {
+        "low_season": false,
+        "month_vs_year_avg_pct": -4.2,
+        "cheapest_months": [
+          5,
+          6,
+          7
+        ],
+        "years": [
+          2023,
+          2024,
+          2025
+        ]
+      },
+      "nutrition": null,
+      "year": null
+    },
+    {
+      "item": "시금치",
+      "kind": "시금치",
+      "unit": "100g",
+      "price": 1082.0,
+      "change_1w_pct": -2.4,
+      "base_1w_date": "2026-11-24",
+      "change_1y_pct": 4.4,
+      "vs_normal_pct": 26.8,
+      "comment": null,
+      "cause": null,
+      "season": {
+        "low_season": true,
+        "month_vs_year_avg_pct": -30.9,
+        "cheapest_months": [
+          3,
+          4,
+          5
+        ],
+        "years": [
+          2023,
+          2024,
+          2025
+        ]
+      },
+      "nutrition": null,
+      "year": null
+    },
+    {
+      "item": "상추",
+      "kind": "적",
+      "unit": "100g",
+      "price": 1162.0,
+      "change_1w_pct": -3.5,
+      "base_1w_date": "2026-11-24",
+      "change_1y_pct": 9.7,
+      "vs_normal_pct": 21.8,
+      "comment": null,
+      "cause": null,
+      "season": {
+        "low_season": true,
+        "month_vs_year_avg_pct": -21.5,
+        "cheapest_months": [
+          4,
+          5,
+          6
+        ],
+        "years": [
+          2023,
+          2024,
+          2025
+        ]
+      },
+      "nutrition": null,
+      "year": null
+    },
+    {
+      "item": "풋고추",
+      "kind": "풋고추(녹광 등)",
+      "unit": "100g",
+      "price": 1657.0,
+      "change_1w_pct": -2.9,
+      "base_1w_date": "2026-11-24",
+      "change_1y_pct": 9.1,
+      "vs_normal_pct": 27.8,
+      "comment": null,
+      "cause": null,
+      "season": {
+        "low_season": true,
+        "month_vs_year_avg_pct": -21.3,
+        "cheapest_months": [
+          5,
+          6,
+          12
+        ],
+        "years": [
+          2023,
+          2024,
+          2025
+        ]
+      },
+      "nutrition": null,
+      "year": null
+    },
+    {
+      "item": "당근",
+      "kind": "무세척(국산)",
+      "unit": "1kg",
+      "price": 4611.0,
+      "change_1w_pct": 0.0,
+      "base_1w_date": "2026-11-24",
+      "change_1y_pct": 40.4,
+      "vs_normal_pct": 23.0,
+      "comment": null,
+      "cause": null,
+      "season": {
+        "low_season": true,
+        "month_vs_year_avg_pct": -11.5,
+        "cheapest_months": [
+          6,
+          7,
+          12
+        ],
+        "years": [
+          2023,
+          2024,
+          2025
+        ]
+      },
+      "nutrition": null,
+      "year": null
+    },
+    {
+      "item": "토마토",
+      "kind": "토마토",
+      "unit": "1kg",
+      "price": 4099.0,
+      "change_1w_pct": -0.6,
+      "base_1w_date": "2026-11-24",
+      "change_1y_pct": -36.7,
+      "vs_normal_pct": -30.4,
+      "comment": null,
+      "cause": null,
+      "season": {
+        "low_season": false,
+        "month_vs_year_avg_pct": 5.4,
+        "cheapest_months": [
+          5,
+          6,
+          7
+        ],
+        "years": [
+          2023,
+          2024,
+          2025
+        ]
+      },
+      "nutrition": null,
+      "year": null
+    },
+    {
+      "item": "사과",
+      "kind": "후지",
+      "unit": "10개",
+      "price": 18202.0,
+      "change_1w_pct": 5.8,
+      "base_1w_date": "2026-11-24",
+      "change_1y_pct": -34.2,
+      "vs_normal_pct": -29.0,
+      "comment": null,
+      "cause": null,
+      "season": {
+        "low_season": false,
+        "month_vs_year_avg_pct": 1.0,
+        "cheapest_months": [
+          3,
+          4,
+          11
+        ],
+        "years": [
+          2023,
+          2024,
+          2025
+        ]
+      },
+      "nutrition": null,
+      "year": null
+    },
+    {
+      "item": "배(신고)",
+      "kind": "신고",
+      "unit": "10개",
+      "price": 28083.0,
+      "change_1w_pct": 3.1,
+      "base_1w_date": "2026-11-24",
+      "change_1y_pct": 6.0,
+      "vs_normal_pct": -0.4,
+      "comment": null,
+      "cause": null,
+      "season": {
+        "low_season": false,
+        "month_vs_year_avg_pct": -9.5,
+        "cheapest_months": [
+          9,
+          10,
+          11
+        ],
+        "years": [
+          2023,
+          2024,
+          2025
+        ]
+      },
+      "nutrition": null,
+      "year": null
+    },
+    {
+      "item": "감귤",
+      "kind": "노지",
+      "unit": "10개",
+      "price": 3642.0,
+      "change_1w_pct": 0.2,
+      "base_1w_date": "2026-11-24",
+      "change_1y_pct": -9.0,
+      "vs_normal_pct": 7.0,
+      "comment": null,
+      "cause": null,
+      "season": {
+        "low_season": true,
+        "month_vs_year_avg_pct": -41.9,
+        "cheapest_months": [
+          1,
+          11,
+          12
+        ],
+        "years": [
+          2023,
+          2024,
+          2025
+        ]
+      },
+      "nutrition": null,
+      "year": null
+    },
+    {
+      "item": "바나나",
+      "kind": "수입",
+      "unit": "100g",
+      "price": 318.0,
+      "change_1w_pct": 1.3,
+      "base_1w_date": "2026-11-24",
+      "change_1y_pct": -3.9,
+      "vs_normal_pct": -0.6,
+      "comment": null,
+      "cause": null,
+      "season": {
+        "low_season": false,
+        "month_vs_year_avg_pct": 0.7,
+        "cheapest_months": [
+          5,
+          7,
+          8
+        ],
+        "years": [
+          2023,
+          2024,
+          2025
+        ]
+      },
+      "nutrition": null,
+      "year": null
+    },
+    {
+      "item": "돼지 삼겹살",
+      "kind": "삼겹살",
+      "unit": "100g",
+      "price": 2785.0,
+      "change_1w_pct": -0.4,
+      "base_1w_date": "2026-11-24",
+      "change_1y_pct": 6.6,
+      "vs_normal_pct": 10.4,
+      "comment": null,
+      "cause": null,
+      "season": null,
+      "nutrition": null,
+      "year": null
+    },
+    {
+      "item": "계란(특란 30구)",
+      "kind": "XL30구",
+      "unit": "30구",
+      "price": 6892.0,
+      "change_1w_pct": -2.5,
+      "base_1w_date": "2026-11-24",
+      "change_1y_pct": 14.3,
+      "vs_normal_pct": 4.7,
+      "comment": null,
+      "cause": null,
+      "season": null,
+      "nutrition": null,
+      "year": null
+    },
+    {
+      "item": "고등어",
+      "kind": "국산(신선 냉장)",
+      "unit": "1마리",
+      "price": 4544.0,
+      "change_1w_pct": -1.4,
+      "base_1w_date": "2026-11-24",
+      "change_1y_pct": 3.1,
+      "vs_normal_pct": -2.0,
+      "comment": null,
+      "cause": null,
+      "season": {
+        "low_season": false,
+        "month_vs_year_avg_pct": 3.4,
+        "cheapest_months": [
+          6,
+          7,
+          9
+        ],
+        "years": [
+          2023,
+          2024,
+          2025
+        ]
+      },
+      "nutrition": null,
+      "year": null
+    }
+  ],
+  "missing": [
+    "오징어"
+  ],
+  "history": {
+    "양파": [
+      {
+        "date": "2025-12-02",
+        "price": 1948.0
+      },
+      {
+        "date": "2025-12-03",
+        "price": 1959.0
+      },
+      {
+        "date": "2025-12-04",
+        "price": 2115.0
+      },
+      {
+        "date": "2025-12-08",
+        "price": 2130.0
+      },
+      {
+        "date": "2025-12-09",
+        "price": 2187.0
+      },
+      {
+        "date": "2025-12-10",
+        "price": 2200.0
+      },
+      {
+        "date": "2025-12-11",
+        "price": 2253.0
+      },
+      {
+        "date": "2025-12-12",
+        "price": 2259.0
+      },
+      {
+        "date": "2025-12-15",
+        "price": 2252.0
+      },
+      {
+        "date": "2025-12-16",
+        "price": 2265.0
+      },
+      {
+        "date": "2025-12-17",
+        "price": 2246.0
+      },
+      {
+        "date": "2025-12-18",
+        "price": 1839.0
+      },
+      {
+        "date": "2025-12-19",
+        "price": 1843.0
+      },
+      {
+        "date": "2025-12-22",
+        "price": 1838.0
+      },
+      {
+        "date": "2025-12-23",
+        "price": 1826.0
+      },
+      {
+        "date": "2025-12-24",
+        "price": 1893.0
+      },
+      {
+        "date": "2025-12-26",
+        "price": 2022.0
+      },
+      {
+        "date": "2025-12-29",
+        "price": 2019.0
+      },
+      {
+        "date": "2025-12-30",
+        "price": 2033.0
+      },
+      {
+        "date": "2025-12-31",
+        "price": 2144.0
+      },
+      {
+        "date": "2026-01-02",
+        "price": 2389.0
+      },
+      {
+        "date": "2026-01-05",
+        "price": 2220.0
+      },
+      {
+        "date": "2026-01-06",
+        "price": 2359.0
+      },
+      {
+        "date": "2026-01-07",
+        "price": 2351.0
+      },
+      {
+        "date": "2026-01-08",
+        "price": 2296.0
+      },
+      {
+        "date": "2026-01-09",
+        "price": 2228.0
+      },
+      {
+        "date": "2026-01-12",
+        "price": 2323.0
+      },
+      {
+        "date": "2026-01-13",
+        "price": 2369.0
+      },
+      {
+        "date": "2026-01-14",
+        "price": 2381.0
+      },
+      {
+        "date": "2026-01-15",
+        "price": 2372.0
+      },
+      {
+        "date": "2026-01-16",
+        "price": 2382.0
+      },
+      {
+        "date": "2026-01-19",
+        "price": 2388.0
+      },
+      {
+        "date": "2026-01-20",
+        "price": 2387.0
+      },
+      {
+        "date": "2026-01-21",
+        "price": 2423.0
+      },
+      {
+        "date": "2026-01-22",
+        "price": 2422.0
+      },
+      {
+        "date": "2026-01-23",
+        "price": 2392.0
+      },
+      {
+        "date": "2026-01-26",
+        "price": 2353.0
+      },
+      {
+        "date": "2026-01-27",
+        "price": 2357.0
+      },
+      {
+        "date": "2026-01-28",
+        "price": 2350.0
+      },
+      {
+        "date": "2026-01-29",
+        "price": 2298.0
+      },
+      {
+        "date": "2026-01-30",
+        "price": 2287.0
+      },
+      {
+        "date": "2026-02-02",
+        "price": 2348.0
+      },
+      {
+        "date": "2026-02-03",
+        "price": 2343.0
+      },
+      {
+        "date": "2026-02-04",
+        "price": 2341.0
+      },
+      {
+        "date": "2026-02-05",
+        "price": 2103.0
+      },
+      {
+        "date": "2026-02-06",
+        "price": 2099.0
+      },
+      {
+        "date": "2026-02-09",
+        "price": 2124.0
+      },
+      {
+        "date": "2026-02-10",
+        "price": 2149.0
+      },
+      {
+        "date": "2026-02-11",
+        "price": 2145.0
+      },
+      {
+        "date": "2026-02-12",
+        "price": 1977.0
+      },
+      {
+        "date": "2026-02-13",
+        "price": 1981.0
+      },
+      {
+        "date": "2026-02-19",
+        "price": 2376.0
+      },
+      {
+        "date": "2026-02-20",
+        "price": 2376.0
+      },
+      {
+        "date": "2026-02-23",
+        "price": 2304.0
+      },
+      {
+        "date": "2026-02-24",
+        "price": 2300.0
+      },
+      {
+        "date": "2026-02-25",
+        "price": 2292.0
+      },
+      {
+        "date": "2026-02-26",
+        "price": 2317.0
+      },
+      {
+        "date": "2026-02-27",
+        "price": 2312.0
+      },
+      {
+        "date": "2026-03-03",
+        "price": 2395.0
+      },
+      {
+        "date": "2026-03-04",
+        "price": 2373.0
+      },
+      {
+        "date": "2026-03-05",
+        "price": 2303.0
+      },
+      {
+        "date": "2026-03-06",
+        "price": 2239.0
+      },
+      {
+        "date": "2026-03-09",
+        "price": 2394.0
+      },
+      {
+        "date": "2026-03-10",
+        "price": 2410.0
+      },
+      {
+        "date": "2026-03-11",
+        "price": 2389.0
+      },
+      {
+        "date": "2026-03-12",
+        "price": 2215.0
+      },
+      {
+        "date": "2026-03-13",
+        "price": 2210.0
+      },
+      {
+        "date": "2026-03-16",
+        "price": 2178.0
+      },
+      {
+        "date": "2026-03-17",
+        "price": 2188.0
+      },
+      {
+        "date": "2026-03-18",
+        "price": 2195.0
+      },
+      {
+        "date": "2026-03-19",
+        "price": 2029.0
+      },
+      {
+        "date": "2026-03-20",
+        "price": 2020.0
+      },
+      {
+        "date": "2026-03-23",
+        "price": 2007.0
+      },
+      {
+        "date": "2026-03-24",
+        "price": 1999.0
+      },
+      {
+        "date": "2026-03-25",
+        "price": 1994.0
+      },
+      {
+        "date": "2026-03-26",
+        "price": 1903.0
+      },
+      {
+        "date": "2026-03-27",
+        "price": 1885.0
+      },
+      {
+        "date": "2026-03-30",
+        "price": 1880.0
+      },
+      {
+        "date": "2026-03-31",
+        "price": 1875.0
+      },
+      {
+        "date": "2026-04-01",
+        "price": 1841.0
+      },
+      {
+        "date": "2026-04-02",
+        "price": 1882.0
+      },
+      {
+        "date": "2026-04-03",
+        "price": 1873.0
+      },
+      {
+        "date": "2026-04-06",
+        "price": 1920.0
+      },
+      {
+        "date": "2026-04-07",
+        "price": 1891.0
+      },
+      {
+        "date": "2026-04-08",
+        "price": 1864.0
+      },
+      {
+        "date": "2026-04-09",
+        "price": 2072.0
+      },
+      {
+        "date": "2026-04-10",
+        "price": 1970.0
+      },
+      {
+        "date": "2026-04-13",
+        "price": 2080.0
+      },
+      {
+        "date": "2026-04-14",
+        "price": 2134.0
+      },
+      {
+        "date": "2026-04-15",
+        "price": 2095.0
+      },
+      {
+        "date": "2026-04-16",
+        "price": 2014.0
+      },
+      {
+        "date": "2026-04-17",
+        "price": 2064.0
+      },
+      {
+        "date": "2026-04-20",
+        "price": 2152.0
+      },
+      {
+        "date": "2026-04-21",
+        "price": 2121.0
+      },
+      {
+        "date": "2026-04-22",
+        "price": 2090.0
+      },
+      {
+        "date": "2026-04-23",
+        "price": 1957.0
+      },
+      {
+        "date": "2026-04-24",
+        "price": 1954.0
+      },
+      {
+        "date": "2026-04-27",
+        "price": 1956.0
+      },
+      {
+        "date": "2026-04-28",
+        "price": 1954.0
+      },
+      {
+        "date": "2026-04-29",
+        "price": 1955.0
+      },
+      {
+        "date": "2026-04-30",
+        "price": 1839.0
+      },
+      {
+        "date": "2026-05-04",
+        "price": 1826.0
+      },
+      {
+        "date": "2026-05-06",
+        "price": 1948.0
+      },
+      {
+        "date": "2026-05-07",
+        "price": 1900.0
+      },
+      {
+        "date": "2026-05-08",
+        "price": 1886.0
+      },
+      {
+        "date": "2026-05-11",
+        "price": 1860.0
+      },
+      {
+        "date": "2026-05-12",
+        "price": 1853.0
+      },
+      {
+        "date": "2026-05-13",
+        "price": 1844.0
+      },
+      {
+        "date": "2026-05-14",
+        "price": 1895.0
+      },
+      {
+        "date": "2026-05-15",
+        "price": 1874.0
+      },
+      {
+        "date": "2026-05-18",
+        "price": 1880.0
+      },
+      {
+        "date": "2026-05-19",
+        "price": 1893.0
+      },
+      {
+        "date": "2026-05-20",
+        "price": 1881.0
+      },
+      {
+        "date": "2026-05-21",
+        "price": 1838.0
+      },
+      {
+        "date": "2026-05-22",
+        "price": 1822.0
+      },
+      {
+        "date": "2026-05-26",
+        "price": 1821.0
+      },
+      {
+        "date": "2026-05-27",
+        "price": 1833.0
+      },
+      {
+        "date": "2026-05-28",
+        "price": 1799.0
+      },
+      {
+        "date": "2026-05-29",
+        "price": 1814.0
+      },
+      {
+        "date": "2026-06-01",
+        "price": 1831.0
+      },
+      {
+        "date": "2026-06-02",
+        "price": 1822.0
+      },
+      {
+        "date": "2026-06-04",
+        "price": 1758.0
+      },
+      {
+        "date": "2026-06-05",
+        "price": 1724.0
+      },
+      {
+        "date": "2026-06-08",
+        "price": 1749.0
+      },
+      {
+        "date": "2026-06-09",
+        "price": 1788.0
+      },
+      {
+        "date": "2026-06-10",
+        "price": 1826.0
+      },
+      {
+        "date": "2026-06-11",
+        "price": 1830.0
+      },
+      {
+        "date": "2026-06-12",
+        "price": 1842.0
+      },
+      {
+        "date": "2026-06-15",
+        "price": 1844.0
+      },
+      {
+        "date": "2026-06-16",
+        "price": 1854.0
+      },
+      {
+        "date": "2026-06-17",
+        "price": 1854.0
+      },
+      {
+        "date": "2026-06-18",
+        "price": 1876.0
+      },
+      {
+        "date": "2026-06-19",
+        "price": 1830.0
+      },
+      {
+        "date": "2026-06-22",
+        "price": 1820.0
+      },
+      {
+        "date": "2026-06-23",
+        "price": 1823.0
+      },
+      {
+        "date": "2026-06-24",
+        "price": 1837.0
+      },
+      {
+        "date": "2026-06-25",
+        "price": 1778.0
+      },
+      {
+        "date": "2026-06-26",
+        "price": 1778.0
+      },
+      {
+        "date": "2026-06-29",
+        "price": 1818.0
+      },
+      {
+        "date": "2026-06-30",
+        "price": 1814.0
+      },
+      {
+        "date": "2026-07-01",
+        "price": 1830.0
+      },
+      {
+        "date": "2026-07-02",
+        "price": 1724.0
+      },
+      {
+        "date": "2026-07-03",
+        "price": 1742.0
+      },
+      {
+        "date": "2026-07-06",
+        "price": 1743.0
+      },
+      {
+        "date": "2026-07-07",
+        "price": 1683.0
+      },
+      {
+        "date": "2026-07-08",
+        "price": 1676.0
+      },
+      {
+        "date": "2026-07-09",
+        "price": 1633.0
+      },
+      {
+        "date": "2026-07-10",
+        "price": 1618.0
+      },
+      {
+        "date": "2026-07-13",
+        "price": 1622.0
+      },
+      {
+        "date": "2026-07-14",
+        "price": 1647.0
+      },
+      {
+        "date": "2026-07-15",
+        "price": 1658.0
+      },
+      {
+        "date": "2026-07-16",
+        "price": 1555.0
+      },
+      {
+        "date": "2026-07-20",
+        "price": 1537.0
+      },
+      {
+        "date": "2026-07-21",
+        "price": 1544.0
+      },
+      {
+        "date": "2026-07-22",
+        "price": 1603.0
+      },
+      {
+        "date": "2026-07-23",
+        "price": 1713.0
+      },
+      {
+        "date": "2026-07-24",
+        "price": 1720.0
+      },
+      {
+        "date": "2026-07-27",
+        "price": 1735.0
+      },
+      {
+        "date": "2026-07-28",
+        "price": 1821.0
+      },
+      {
+        "date": "2026-07-29",
+        "price": 1830.0
+      },
+      {
+        "date": "2026-07-30",
+        "price": 1876.0
+      },
+      {
+        "date": "2026-07-31",
+        "price": 1874.0
+      },
+      {
+        "date": "2026-08-03",
+        "price": 1913.0
+      },
+      {
+        "date": "2026-08-04",
+        "price": 1907.0
+      },
+      {
+        "date": "2026-08-05",
+        "price": 1874.0
+      },
+      {
+        "date": "2026-08-06",
+        "price": 1816.0
+      },
+      {
+        "date": "2026-08-07",
+        "price": 1797.0
+      },
+      {
+        "date": "2026-08-10",
+        "price": 1783.0
+      },
+      {
+        "date": "2026-08-11",
+        "price": 1766.0
+      },
+      {
+        "date": "2026-08-12",
+        "price": 1767.0
+      },
+      {
+        "date": "2026-08-13",
+        "price": 1819.0
+      },
+      {
+        "date": "2026-08-14",
+        "price": 1961.0
+      },
+      {
+        "date": "2026-08-18",
+        "price": 1983.0
+      },
+      {
+        "date": "2026-08-19",
+        "price": 1989.0
+      },
+      {
+        "date": "2026-08-20",
+        "price": 1995.0
+      },
+      {
+        "date": "2026-08-21",
+        "price": 1993.0
+      },
+      {
+        "date": "2026-08-24",
+        "price": 1974.0
+      },
+      {
+        "date": "2026-08-25",
+        "price": 1980.0
+      },
+      {
+        "date": "2026-08-26",
+        "price": 1983.0
+      },
+      {
+        "date": "2026-08-27",
+        "price": 2005.0
+      },
+      {
+        "date": "2026-08-28",
+        "price": 2006.0
+      },
+      {
+        "date": "2026-08-31",
+        "price": 2015.0
+      },
+      {
+        "date": "2026-09-01",
+        "price": 2025.0
+      },
+      {
+        "date": "2026-09-02",
+        "price": 2031.0
+      },
+      {
+        "date": "2026-09-03",
+        "price": 1718.0
+      },
+      {
+        "date": "2026-09-04",
+        "price": 1711.0
+      },
+      {
+        "date": "2026-09-07",
+        "price": 1800.0
+      },
+      {
+        "date": "2026-09-08",
+        "price": 1851.0
+      },
+      {
+        "date": "2026-09-09",
+        "price": 1869.0
+      },
+      {
+        "date": "2026-09-10",
+        "price": 1852.0
+      },
+      {
+        "date": "2026-09-11",
+        "price": 1815.0
+      },
+      {
+        "date": "2026-09-14",
+        "price": 1800.0
+      },
+      {
+        "date": "2026-09-15",
+        "price": 1799.0
+      },
+      {
+        "date": "2026-09-16",
+        "price": 1831.0
+      },
+      {
+        "date": "2026-09-17",
+        "price": 1876.0
+      },
+      {
+        "date": "2026-09-18",
+        "price": 1874.0
+      },
+      {
+        "date": "2026-09-21",
+        "price": 1908.0
+      },
+      {
+        "date": "2026-09-22",
+        "price": 1910.0
+      },
+      {
+        "date": "2026-09-23",
+        "price": 1929.0
+      },
+      {
+        "date": "2026-09-28",
+        "price": 2049.0
+      },
+      {
+        "date": "2026-09-29",
+        "price": 2061.0
+      },
+      {
+        "date": "2026-09-30",
+        "price": 2078.0
+      },
+      {
+        "date": "2026-10-01",
+        "price": 2123.0
+      },
+      {
+        "date": "2026-10-02",
+        "price": 2166.0
+      },
+      {
+        "date": "2026-10-06",
+        "price": 2307.0
+      },
+      {
+        "date": "2026-10-07",
+        "price": 2359.0
+      },
+      {
+        "date": "2026-10-08",
+        "price": 2058.0
+      },
+      {
+        "date": "2026-10-12",
+        "price": 2053.0
+      },
+      {
+        "date": "2026-10-13",
+        "price": 2052.0
+      },
+      {
+        "date": "2026-10-14",
+        "price": 2074.0
+      },
+      {
+        "date": "2026-10-15",
+        "price": 2252.0
+      },
+      {
+        "date": "2026-10-16",
+        "price": 2214.0
+      },
+      {
+        "date": "2026-10-19",
+        "price": 2218.0
+      },
+      {
+        "date": "2026-10-20",
+        "price": 2213.0
+      },
+      {
+        "date": "2026-10-21",
+        "price": 2265.0
+      },
+      {
+        "date": "2026-10-22",
+        "price": 2167.0
+      },
+      {
+        "date": "2026-10-23",
+        "price": 2165.0
+      },
+      {
+        "date": "2026-10-26",
+        "price": 2195.0
+      },
+      {
+        "date": "2026-10-27",
+        "price": 2245.0
+      },
+      {
+        "date": "2026-10-28",
+        "price": 2206.0
+      },
+      {
+        "date": "2026-10-29",
+        "price": 1977.0
+      },
+      {
+        "date": "2026-10-30",
+        "price": 1890.0
+      },
+      {
+        "date": "2026-11-02",
+        "price": 1967.0
+      },
+      {
+        "date": "2026-11-03",
+        "price": 2075.0
+      },
+      {
+        "date": "2026-11-04",
+        "price": 2167.0
+      },
+      {
+        "date": "2026-11-05",
+        "price": 2050.0
+      },
+      {
+        "date": "2026-11-06",
+        "price": 1893.0
+      },
+      {
+        "date": "2026-11-09",
+        "price": 1969.0
+      },
+      {
+        "date": "2026-11-10",
+        "price": 2038.0
+      },
+      {
+        "date": "2026-11-11",
+        "price": 2124.0
+      },
+      {
+        "date": "2026-11-12",
+        "price": 2143.0
+      },
+      {
+        "date": "2026-11-13",
+        "price": 1946.0
+      },
+      {
+        "date": "2026-11-16",
+        "price": 2019.0
+      },
+      {
+        "date": "2026-11-17",
+        "price": 2080.0
+      },
+      {
+        "date": "2026-11-18",
+        "price": 2124.0
+      },
+      {
+        "date": "2026-11-19",
+        "price": 2056.0
+      },
+      {
+        "date": "2026-11-20",
+        "price": 1792.0
+      },
+      {
+        "date": "2026-11-23",
+        "price": 1756.0
+      },
+      {
+        "date": "2026-11-24",
+        "price": 1781.0
+      },
+      {
+        "date": "2026-11-25",
+        "price": 1864.0
+      },
+      {
+        "date": "2026-11-26",
+        "price": 1869.0
+      },
+      {
+        "date": "2026-11-27",
+        "price": 1857.0
+      },
+      {
+        "date": "2026-11-30",
+        "price": 2042.0
+      },
+      {
+        "date": "2026-12-01",
+        "price": 2100.0
+      }
+    ],
+    "애호박": [
+      {
+        "date": "2025-12-02",
+        "price": 1460.0
+      },
+      {
+        "date": "2025-12-03",
+        "price": 1479.0
+      },
+      {
+        "date": "2025-12-04",
+        "price": 1527.0
+      },
+      {
+        "date": "2025-12-08",
+        "price": 1595.0
+      },
+      {
+        "date": "2025-12-09",
+        "price": 1617.0
+      },
+      {
+        "date": "2025-12-10",
+        "price": 1631.0
+      },
+      {
+        "date": "2025-12-11",
+        "price": 1691.0
+      },
+      {
+        "date": "2025-12-12",
+        "price": 1617.0
+      },
+      {
+        "date": "2025-12-15",
+        "price": 1651.0
+      },
+      {
+        "date": "2025-12-16",
+        "price": 1676.0
+      },
+      {
+        "date": "2025-12-17",
+        "price": 1692.0
+      },
+      {
+        "date": "2025-12-18",
+        "price": 1594.0
+      },
+      {
+        "date": "2025-12-19",
+        "price": 1588.0
+      },
+      {
+        "date": "2025-12-22",
+        "price": 1611.0
+      },
+      {
+        "date": "2025-12-23",
+        "price": 1652.0
+      },
+      {
+        "date": "2025-12-24",
+        "price": 1688.0
+      },
+      {
+        "date": "2025-12-26",
+        "price": 1773.0
+      },
+      {
+        "date": "2025-12-29",
+        "price": 1827.0
+      },
+      {
+        "date": "2025-12-30",
+        "price": 1848.0
+      },
+      {
+        "date": "2025-12-31",
+        "price": 1863.0
+      },
+      {
+        "date": "2026-01-02",
+        "price": 1714.0
+      },
+      {
+        "date": "2026-01-05",
+        "price": 1985.0
+      },
+      {
+        "date": "2026-01-06",
+        "price": 2019.0
+      },
+      {
+        "date": "2026-01-07",
+        "price": 1994.0
+      },
+      {
+        "date": "2026-01-08",
+        "price": 2031.0
+      },
+      {
+        "date": "2026-01-09",
+        "price": 2090.0
+      },
+      {
+        "date": "2026-01-12",
+        "price": 2110.0
+      },
+      {
+        "date": "2026-01-13",
+        "price": 2130.0
+      },
+      {
+        "date": "2026-01-14",
+        "price": 2162.0
+      },
+      {
+        "date": "2026-01-15",
+        "price": 2324.0
+      },
+      {
+        "date": "2026-01-16",
+        "price": 2341.0
+      },
+      {
+        "date": "2026-01-19",
+        "price": 2357.0
+      },
+      {
+        "date": "2026-01-20",
+        "price": 2351.0
+      },
+      {
+        "date": "2026-01-21",
+        "price": 2356.0
+      },
+      {
+        "date": "2026-01-22",
+        "price": 2302.0
+      },
+      {
+        "date": "2026-01-23",
+        "price": 2275.0
+      },
+      {
+        "date": "2026-01-26",
+        "price": 2295.0
+      },
+      {
+        "date": "2026-01-27",
+        "price": 2311.0
+      },
+      {
+        "date": "2026-01-28",
+        "price": 2324.0
+      },
+      {
+        "date": "2026-01-29",
+        "price": 2349.0
+      },
+      {
+        "date": "2026-01-30",
+        "price": 2366.0
+      },
+      {
+        "date": "2026-02-02",
+        "price": 2370.0
+      },
+      {
+        "date": "2026-02-03",
+        "price": 2268.0
+      },
+      {
+        "date": "2026-02-04",
+        "price": 2398.0
+      },
+      {
+        "date": "2026-02-05",
+        "price": 2425.0
+      },
+      {
+        "date": "2026-02-06",
+        "price": 2449.0
+      },
+      {
+        "date": "2026-02-09",
+        "price": 2494.0
+      },
+      {
+        "date": "2026-02-10",
+        "price": 2553.0
+      },
+      {
+        "date": "2026-02-11",
+        "price": 2569.0
+      },
+      {
+        "date": "2026-02-12",
+        "price": 2535.0
+      },
+      {
+        "date": "2026-02-13",
+        "price": 2597.0
+      },
+      {
+        "date": "2026-02-19",
+        "price": 2611.0
+      },
+      {
+        "date": "2026-02-20",
+        "price": 2509.0
+      },
+      {
+        "date": "2026-02-23",
+        "price": 2471.0
+      },
+      {
+        "date": "2026-02-24",
+        "price": 2424.0
+      },
+      {
+        "date": "2026-02-25",
+        "price": 2362.0
+      },
+      {
+        "date": "2026-02-26",
+        "price": 2119.0
+      },
+      {
+        "date": "2026-02-27",
+        "price": 2078.0
+      },
+      {
+        "date": "2026-03-03",
+        "price": 2104.0
+      },
+      {
+        "date": "2026-03-04",
+        "price": 2078.0
+      },
+      {
+        "date": "2026-03-05",
+        "price": 1957.0
+      },
+      {
+        "date": "2026-03-06",
+        "price": 1917.0
+      },
+      {
+        "date": "2026-03-09",
+        "price": 1937.0
+      },
+      {
+        "date": "2026-03-10",
+        "price": 1909.0
+      },
+      {
+        "date": "2026-03-11",
+        "price": 1927.0
+      },
+      {
+        "date": "2026-03-12",
+        "price": 1907.0
+      },
+      {
+        "date": "2026-03-13",
+        "price": 1886.0
+      },
+      {
+        "date": "2026-03-16",
+        "price": 1871.0
+      },
+      {
+        "date": "2026-03-17",
+        "price": 1870.0
+      },
+      {
+        "date": "2026-03-18",
+        "price": 1889.0
+      },
+      {
+        "date": "2026-03-19",
+        "price": 1844.0
+      },
+      {
+        "date": "2026-03-20",
+        "price": 1816.0
+      },
+      {
+        "date": "2026-03-23",
+        "price": 1832.0
+      },
+      {
+        "date": "2026-03-24",
+        "price": 1805.0
+      },
+      {
+        "date": "2026-03-25",
+        "price": 1814.0
+      },
+      {
+        "date": "2026-03-26",
+        "price": 1676.0
+      },
+      {
+        "date": "2026-03-27",
+        "price": 1656.0
+      },
+      {
+        "date": "2026-03-30",
+        "price": 1627.0
+      },
+      {
+        "date": "2026-03-31",
+        "price": 1596.0
+      },
+      {
+        "date": "2026-04-01",
+        "price": 1487.0
+      },
+      {
+        "date": "2026-04-02",
+        "price": 1477.0
+      },
+      {
+        "date": "2026-04-03",
+        "price": 1531.0
+      },
+      {
+        "date": "2026-04-06",
+        "price": 1535.0
+      },
+      {
+        "date": "2026-04-07",
+        "price": 1539.0
+      },
+      {
+        "date": "2026-04-08",
+        "price": 1530.0
+      },
+      {
+        "date": "2026-04-09",
+        "price": 1360.0
+      },
+      {
+        "date": "2026-04-10",
+        "price": 1331.0
+      },
+      {
+        "date": "2026-04-13",
+        "price": 1344.0
+      },
+      {
+        "date": "2026-04-14",
+        "price": 1333.0
+      },
+      {
+        "date": "2026-04-15",
+        "price": 1339.0
+      },
+      {
+        "date": "2026-04-16",
+        "price": 1266.0
+      },
+      {
+        "date": "2026-04-17",
+        "price": 1233.0
+      },
+      {
+        "date": "2026-04-20",
+        "price": 1296.0
+      },
+      {
+        "date": "2026-04-21",
+        "price": 1341.0
+      },
+      {
+        "date": "2026-04-22",
+        "price": 1324.0
+      },
+      {
+        "date": "2026-04-23",
+        "price": 1240.0
+      },
+      {
+        "date": "2026-04-24",
+        "price": 1215.0
+      },
+      {
+        "date": "2026-04-27",
+        "price": 1215.0
+      },
+      {
+        "date": "2026-04-28",
+        "price": 1200.0
+      },
+      {
+        "date": "2026-04-29",
+        "price": 1193.0
+      },
+      {
+        "date": "2026-04-30",
+        "price": 1187.0
+      },
+      {
+        "date": "2026-05-04",
+        "price": 1164.0
+      },
+      {
+        "date": "2026-05-06",
+        "price": 1134.0
+      },
+      {
+        "date": "2026-05-07",
+        "price": 951.0
+      },
+      {
+        "date": "2026-05-08",
+        "price": 936.0
+      },
+      {
+        "date": "2026-05-11",
+        "price": 930.0
+      },
+      {
+        "date": "2026-05-12",
+        "price": 922.0
+      },
+      {
+        "date": "2026-05-13",
+        "price": 904.0
+      },
+      {
+        "date": "2026-05-14",
+        "price": 890.0
+      },
+      {
+        "date": "2026-05-15",
+        "price": 890.0
+      },
+      {
+        "date": "2026-05-18",
+        "price": 877.0
+      },
+      {
+        "date": "2026-05-19",
+        "price": 865.0
+      },
+      {
+        "date": "2026-05-20",
+        "price": 860.0
+      },
+      {
+        "date": "2026-05-21",
+        "price": 828.0
+      },
+      {
+        "date": "2026-05-22",
+        "price": 827.0
+      },
+      {
+        "date": "2026-05-26",
+        "price": 835.0
+      },
+      {
+        "date": "2026-05-27",
+        "price": 855.0
+      },
+      {
+        "date": "2026-05-28",
+        "price": 1025.0
+      },
+      {
+        "date": "2026-05-29",
+        "price": 1034.0
+      },
+      {
+        "date": "2026-06-01",
+        "price": 1039.0
+      },
+      {
+        "date": "2026-06-02",
+        "price": 1046.0
+      },
+      {
+        "date": "2026-06-04",
+        "price": 1068.0
+      },
+      {
+        "date": "2026-06-05",
+        "price": 1078.0
+      },
+      {
+        "date": "2026-06-08",
+        "price": 1154.0
+      },
+      {
+        "date": "2026-06-09",
+        "price": 1171.0
+      },
+      {
+        "date": "2026-06-10",
+        "price": 1188.0
+      },
+      {
+        "date": "2026-06-11",
+        "price": 1208.0
+      },
+      {
+        "date": "2026-06-12",
+        "price": 1207.0
+      },
+      {
+        "date": "2026-06-15",
+        "price": 1208.0
+      },
+      {
+        "date": "2026-06-16",
+        "price": 1186.0
+      },
+      {
+        "date": "2026-06-17",
+        "price": 1184.0
+      },
+      {
+        "date": "2026-06-18",
+        "price": 1116.0
+      },
+      {
+        "date": "2026-06-19",
+        "price": 1104.0
+      },
+      {
+        "date": "2026-06-22",
+        "price": 1135.0
+      },
+      {
+        "date": "2026-06-23",
+        "price": 1138.0
+      },
+      {
+        "date": "2026-06-24",
+        "price": 1121.0
+      },
+      {
+        "date": "2026-06-25",
+        "price": 994.0
+      },
+      {
+        "date": "2026-06-26",
+        "price": 983.0
+      },
+      {
+        "date": "2026-06-29",
+        "price": 969.0
+      },
+      {
+        "date": "2026-06-30",
+        "price": 960.0
+      },
+      {
+        "date": "2026-07-01",
+        "price": 960.0
+      },
+      {
+        "date": "2026-07-02",
+        "price": 1056.0
+      },
+      {
+        "date": "2026-07-03",
+        "price": 1039.0
+      },
+      {
+        "date": "2026-07-06",
+        "price": 1028.0
+      },
+      {
+        "date": "2026-07-07",
+        "price": 1026.0
+      },
+      {
+        "date": "2026-07-08",
+        "price": 1011.0
+      },
+      {
+        "date": "2026-07-09",
+        "price": 1000.0
+      },
+      {
+        "date": "2026-07-10",
+        "price": 989.0
+      },
+      {
+        "date": "2026-07-13",
+        "price": 1022.0
+      },
+      {
+        "date": "2026-07-14",
+        "price": 1021.0
+      },
+      {
+        "date": "2026-07-15",
+        "price": 1024.0
+      },
+      {
+        "date": "2026-07-16",
+        "price": 987.0
+      },
+      {
+        "date": "2026-07-20",
+        "price": 1126.0
+      },
+      {
+        "date": "2026-07-21",
+        "price": 1164.0
+      },
+      {
+        "date": "2026-07-22",
+        "price": 1162.0
+      },
+      {
+        "date": "2026-07-23",
+        "price": 1158.0
+      },
+      {
+        "date": "2026-07-24",
+        "price": 1166.0
+      },
+      {
+        "date": "2026-07-27",
+        "price": 1180.0
+      },
+      {
+        "date": "2026-07-28",
+        "price": 1172.0
+      },
+      {
+        "date": "2026-07-29",
+        "price": 1221.0
+      },
+      {
+        "date": "2026-07-30",
+        "price": 1139.0
+      },
+      {
+        "date": "2026-07-31",
+        "price": 1161.0
+      },
+      {
+        "date": "2026-08-03",
+        "price": 1189.0
+      },
+      {
+        "date": "2026-08-04",
+        "price": 1214.0
+      },
+      {
+        "date": "2026-08-05",
+        "price": 1214.0
+      },
+      {
+        "date": "2026-08-06",
+        "price": 1498.0
+      },
+      {
+        "date": "2026-08-07",
+        "price": 1504.0
+      },
+      {
+        "date": "2026-08-10",
+        "price": 1491.0
+      },
+      {
+        "date": "2026-08-11",
+        "price": 1497.0
+      },
+      {
+        "date": "2026-08-12",
+        "price": 1501.0
+      },
+      {
+        "date": "2026-08-13",
+        "price": 1504.0
+      },
+      {
+        "date": "2026-08-14",
+        "price": 1502.0
+      },
+      {
+        "date": "2026-08-18",
+        "price": 1516.0
+      },
+      {
+        "date": "2026-08-19",
+        "price": 1489.0
+      },
+      {
+        "date": "2026-08-20",
+        "price": 1435.0
+      },
+      {
+        "date": "2026-08-21",
+        "price": 1311.0
+      },
+      {
+        "date": "2026-08-24",
+        "price": 1386.0
+      },
+      {
+        "date": "2026-08-25",
+        "price": 1381.0
+      },
+      {
+        "date": "2026-08-26",
+        "price": 1406.0
+      },
+      {
+        "date": "2026-08-27",
+        "price": 1692.0
+      },
+      {
+        "date": "2026-08-28",
+        "price": 1736.0
+      },
+      {
+        "date": "2026-08-31",
+        "price": 1736.0
+      },
+      {
+        "date": "2026-09-01",
+        "price": 1808.0
+      },
+      {
+        "date": "2026-09-02",
+        "price": 2032.0
+      },
+      {
+        "date": "2026-09-03",
+        "price": 2655.0
+      },
+      {
+        "date": "2026-09-04",
+        "price": 2785.0
+      },
+      {
+        "date": "2026-09-07",
+        "price": 2833.0
+      },
+      {
+        "date": "2026-09-08",
+        "price": 2851.0
+      },
+      {
+        "date": "2026-09-09",
+        "price": 2791.0
+      },
+      {
+        "date": "2026-09-10",
+        "price": 2622.0
+      },
+      {
+        "date": "2026-09-11",
+        "price": 2571.0
+      },
+      {
+        "date": "2026-09-14",
+        "price": 2585.0
+      },
+      {
+        "date": "2026-09-15",
+        "price": 2547.0
+      },
+      {
+        "date": "2026-09-16",
+        "price": 2551.0
+      },
+      {
+        "date": "2026-09-17",
+        "price": 2320.0
+      },
+      {
+        "date": "2026-09-18",
+        "price": 2279.0
+      },
+      {
+        "date": "2026-09-21",
+        "price": 2248.0
+      },
+      {
+        "date": "2026-09-22",
+        "price": 1923.0
+      },
+      {
+        "date": "2026-09-23",
+        "price": 1787.0
+      },
+      {
+        "date": "2026-09-28",
+        "price": 1718.0
+      },
+      {
+        "date": "2026-09-29",
+        "price": 1576.0
+      },
+      {
+        "date": "2026-09-30",
+        "price": 1554.0
+      },
+      {
+        "date": "2026-10-01",
+        "price": 1339.0
+      },
+      {
+        "date": "2026-10-02",
+        "price": 1330.0
+      },
+      {
+        "date": "2026-10-06",
+        "price": 1333.0
+      },
+      {
+        "date": "2026-10-07",
+        "price": 1267.0
+      },
+      {
+        "date": "2026-10-08",
+        "price": 1164.0
+      },
+      {
+        "date": "2026-10-12",
+        "price": 1120.0
+      },
+      {
+        "date": "2026-10-13",
+        "price": 1112.0
+      },
+      {
+        "date": "2026-10-14",
+        "price": 1112.0
+      },
+      {
+        "date": "2026-10-15",
+        "price": 1101.0
+      },
+      {
+        "date": "2026-10-16",
+        "price": 1079.0
+      },
+      {
+        "date": "2026-10-19",
+        "price": 1089.0
+      },
+      {
+        "date": "2026-10-20",
+        "price": 1098.0
+      },
+      {
+        "date": "2026-10-21",
+        "price": 1083.0
+      },
+      {
+        "date": "2026-10-22",
+        "price": 1143.0
+      },
+      {
+        "date": "2026-10-23",
+        "price": 1144.0
+      },
+      {
+        "date": "2026-10-26",
+        "price": 1153.0
+      },
+      {
+        "date": "2026-10-27",
+        "price": 1159.0
+      },
+      {
+        "date": "2026-10-28",
+        "price": 1220.0
+      },
+      {
+        "date": "2026-10-29",
+        "price": 1202.0
+      },
+      {
+        "date": "2026-10-30",
+        "price": 1229.0
+      },
+      {
+        "date": "2026-11-02",
+        "price": 1373.0
+      },
+      {
+        "date": "2026-11-03",
+        "price": 1425.0
+      },
+      {
+        "date": "2026-11-04",
+        "price": 1435.0
+      },
+      {
+        "date": "2026-11-05",
+        "price": 1528.0
+      },
+      {
+        "date": "2026-11-06",
+        "price": 1556.0
+      },
+      {
+        "date": "2026-11-09",
+        "price": 1698.0
+      },
+      {
+        "date": "2026-11-10",
+        "price": 1808.0
+      },
+      {
+        "date": "2026-11-11",
+        "price": 1825.0
+      },
+      {
+        "date": "2026-11-12",
+        "price": 1834.0
+      },
+      {
+        "date": "2026-11-13",
+        "price": 1862.0
+      },
+      {
+        "date": "2026-11-16",
+        "price": 1876.0
+      },
+      {
+        "date": "2026-11-17",
+        "price": 1849.0
+      },
+      {
+        "date": "2026-11-18",
+        "price": 1811.0
+      },
+      {
+        "date": "2026-11-19",
+        "price": 1568.0
+      },
+      {
+        "date": "2026-11-20",
+        "price": 1539.0
+      },
+      {
+        "date": "2026-11-23",
+        "price": 1515.0
+      },
+      {
+        "date": "2026-11-24",
+        "price": 1495.0
+      },
+      {
+        "date": "2026-11-25",
+        "price": 1498.0
+      },
+      {
+        "date": "2026-11-26",
+        "price": 1625.0
+      },
+      {
+        "date": "2026-11-27",
+        "price": 1652.0
+      },
+      {
+        "date": "2026-11-30",
+        "price": 1667.0
+      },
+      {
+        "date": "2026-12-01",
+        "price": 1698.0
+      }
+    ],
+    "감자": [
+      {
+        "date": "2025-12-02",
+        "price": 395.0
+      },
+      {
+        "date": "2025-12-03",
+        "price": 395.0
+      },
+      {
+        "date": "2025-12-04",
+        "price": 407.0
+      },
+      {
+        "date": "2025-12-08",
+        "price": 405.0
+      },
+      {
+        "date": "2025-12-09",
+        "price": 406.0
+      },
+      {
+        "date": "2025-12-10",
+        "price": 411.0
+      },
+      {
+        "date": "2025-12-11",
+        "price": 415.0
+      },
+      {
+        "date": "2025-12-12",
+        "price": 414.0
+      },
+      {
+        "date": "2025-12-15",
+        "price": 413.0
+      },
+      {
+        "date": "2025-12-16",
+        "price": 414.0
+      },
+      {
+        "date": "2025-12-17",
+        "price": 414.0
+      },
+      {
+        "date": "2025-12-18",
+        "price": 387.0
+      },
+      {
+        "date": "2025-12-19",
+        "price": 382.0
+      },
+      {
+        "date": "2025-12-22",
+        "price": 382.0
+      },
+      {
+        "date": "2025-12-23",
+        "price": 384.0
+      },
+      {
+        "date": "2025-12-24",
+        "price": 384.0
+      },
+      {
+        "date": "2025-12-26",
+        "price": 389.0
+      },
+      {
+        "date": "2025-12-29",
+        "price": 389.0
+      },
+      {
+        "date": "2025-12-30",
+        "price": 389.0
+      },
+      {
+        "date": "2025-12-31",
+        "price": 397.0
+      },
+      {
+        "date": "2026-01-02",
+        "price": 375.0
+      },
+      {
+        "date": "2026-01-05",
+        "price": 376.0
+      },
+      {
+        "date": "2026-01-06",
+        "price": 376.0
+      },
+      {
+        "date": "2026-01-07",
+        "price": 377.0
+      },
+      {
+        "date": "2026-01-08",
+        "price": 372.0
+      },
+      {
+        "date": "2026-01-09",
+        "price": 375.0
+      },
+      {
+        "date": "2026-01-12",
+        "price": 378.0
+      },
+      {
+        "date": "2026-01-13",
+        "price": 378.0
+      },
+      {
+        "date": "2026-01-14",
+        "price": 380.0
+      },
+      {
+        "date": "2026-01-15",
+        "price": 372.0
+      },
+      {
+        "date": "2026-01-16",
+        "price": 374.0
+      },
+      {
+        "date": "2026-01-19",
+        "price": 372.0
+      },
+      {
+        "date": "2026-01-20",
+        "price": 362.0
+      },
+      {
+        "date": "2026-01-21",
+        "price": 365.0
+      },
+      {
+        "date": "2026-01-22",
+        "price": 379.0
+      },
+      {
+        "date": "2026-01-23",
+        "price": 385.0
+      },
+      {
+        "date": "2026-01-26",
+        "price": 383.0
+      },
+      {
+        "date": "2026-01-27",
+        "price": 383.0
+      },
+      {
+        "date": "2026-01-28",
+        "price": 385.0
+      },
+      {
+        "date": "2026-01-29",
+        "price": 393.0
+      },
+      {
+        "date": "2026-01-30",
+        "price": 390.0
+      },
+      {
+        "date": "2026-02-02",
+        "price": 386.0
+      },
+      {
+        "date": "2026-02-03",
+        "price": 389.0
+      },
+      {
+        "date": "2026-02-04",
+        "price": 395.0
+      },
+      {
+        "date": "2026-02-05",
+        "price": 389.0
+      },
+      {
+        "date": "2026-02-06",
+        "price": 387.0
+      },
+      {
+        "date": "2026-02-09",
+        "price": 400.0
+      },
+      {
+        "date": "2026-02-10",
+        "price": 399.0
+      },
+      {
+        "date": "2026-02-11",
+        "price": 406.0
+      },
+      {
+        "date": "2026-02-12",
+        "price": 402.0
+      },
+      {
+        "date": "2026-02-13",
+        "price": 400.0
+      },
+      {
+        "date": "2026-02-19",
+        "price": 398.0
+      },
+      {
+        "date": "2026-02-20",
+        "price": 412.0
+      },
+      {
+        "date": "2026-02-23",
+        "price": 410.0
+      },
+      {
+        "date": "2026-02-24",
+        "price": 411.0
+      },
+      {
+        "date": "2026-02-25",
+        "price": 416.0
+      },
+      {
+        "date": "2026-02-26",
+        "price": 415.0
+      },
+      {
+        "date": "2026-02-27",
+        "price": 408.0
+      },
+      {
+        "date": "2026-03-03",
+        "price": 416.0
+      },
+      {
+        "date": "2026-03-04",
+        "price": 417.0
+      },
+      {
+        "date": "2026-03-05",
+        "price": 422.0
+      },
+      {
+        "date": "2026-03-06",
+        "price": 420.0
+      },
+      {
+        "date": "2026-03-09",
+        "price": 424.0
+      },
+      {
+        "date": "2026-03-10",
+        "price": 424.0
+      },
+      {
+        "date": "2026-03-11",
+        "price": 420.0
+      },
+      {
+        "date": "2026-03-12",
+        "price": 415.0
+      },
+      {
+        "date": "2026-03-13",
+        "price": 418.0
+      },
+      {
+        "date": "2026-03-16",
+        "price": 419.0
+      },
+      {
+        "date": "2026-03-17",
+        "price": 427.0
+      },
+      {
+        "date": "2026-03-18",
+        "price": 430.0
+      },
+      {
+        "date": "2026-03-19",
+        "price": 433.0
+      },
+      {
+        "date": "2026-03-20",
+        "price": 437.0
+      },
+      {
+        "date": "2026-03-23",
+        "price": 438.0
+      },
+      {
+        "date": "2026-03-24",
+        "price": 437.0
+      },
+      {
+        "date": "2026-03-25",
+        "price": 437.0
+      },
+      {
+        "date": "2026-03-26",
+        "price": 438.0
+      },
+      {
+        "date": "2026-03-27",
+        "price": 438.0
+      },
+      {
+        "date": "2026-03-30",
+        "price": 437.0
+      },
+      {
+        "date": "2026-03-31",
+        "price": 439.0
+      },
+      {
+        "date": "2026-04-01",
+        "price": 439.0
+      },
+      {
+        "date": "2026-04-02",
+        "price": 440.0
+      },
+      {
+        "date": "2026-04-03",
+        "price": 438.0
+      },
+      {
+        "date": "2026-04-06",
+        "price": 439.0
+      },
+      {
+        "date": "2026-04-07",
+        "price": 445.0
+      },
+      {
+        "date": "2026-04-08",
+        "price": 460.0
+      },
+      {
+        "date": "2026-04-09",
+        "price": 461.0
+      },
+      {
+        "date": "2026-04-10",
+        "price": 459.0
+      },
+      {
+        "date": "2026-04-13",
+        "price": 461.0
+      },
+      {
+        "date": "2026-04-14",
+        "price": 464.0
+      },
+      {
+        "date": "2026-04-15",
+        "price": 467.0
+      },
+      {
+        "date": "2026-04-16",
+        "price": 451.0
+      },
+      {
+        "date": "2026-04-17",
+        "price": 454.0
+      },
+      {
+        "date": "2026-04-20",
+        "price": 456.0
+      },
+      {
+        "date": "2026-04-21",
+        "price": 462.0
+      },
+      {
+        "date": "2026-04-22",
+        "price": 458.0
+      },
+      {
+        "date": "2026-04-23",
+        "price": 458.0
+      },
+      {
+        "date": "2026-04-24",
+        "price": 458.0
+      },
+      {
+        "date": "2026-04-27",
+        "price": 451.0
+      },
+      {
+        "date": "2026-04-28",
+        "price": 436.0
+      },
+      {
+        "date": "2026-04-29",
+        "price": 440.0
+      },
+      {
+        "date": "2026-04-30",
+        "price": 440.0
+      },
+      {
+        "date": "2026-05-04",
+        "price": 420.0
+      },
+      {
+        "date": "2026-05-06",
+        "price": 421.0
+      },
+      {
+        "date": "2026-05-07",
+        "price": 421.0
+      },
+      {
+        "date": "2026-05-08",
+        "price": 421.0
+      },
+      {
+        "date": "2026-05-11",
+        "price": 427.0
+      },
+      {
+        "date": "2026-05-28",
+        "price": 341.0
+      },
+      {
+        "date": "2026-05-29",
+        "price": 341.0
+      },
+      {
+        "date": "2026-06-01",
+        "price": 333.0
+      },
+      {
+        "date": "2026-06-02",
+        "price": 342.0
+      },
+      {
+        "date": "2026-06-04",
+        "price": 356.0
+      },
+      {
+        "date": "2026-06-05",
+        "price": 358.0
+      },
+      {
+        "date": "2026-06-08",
+        "price": 392.0
+      },
+      {
+        "date": "2026-06-09",
+        "price": 384.0
+      },
+      {
+        "date": "2026-06-10",
+        "price": 381.0
+      },
+      {
+        "date": "2026-06-11",
+        "price": 384.0
+      },
+      {
+        "date": "2026-06-12",
+        "price": 381.0
+      },
+      {
+        "date": "2026-06-15",
+        "price": 385.0
+      },
+      {
+        "date": "2026-06-16",
+        "price": 383.0
+      },
+      {
+        "date": "2026-06-17",
+        "price": 368.0
+      },
+      {
+        "date": "2026-06-18",
+        "price": 350.0
+      },
+      {
+        "date": "2026-06-19",
+        "price": 338.0
+      },
+      {
+        "date": "2026-06-22",
+        "price": 320.0
+      },
+      {
+        "date": "2026-06-23",
+        "price": 321.0
+      },
+      {
+        "date": "2026-06-24",
+        "price": 316.0
+      },
+      {
+        "date": "2026-06-25",
+        "price": 313.0
+      },
+      {
+        "date": "2026-06-26",
+        "price": 311.0
+      },
+      {
+        "date": "2026-06-29",
+        "price": 308.0
+      },
+      {
+        "date": "2026-06-30",
+        "price": 320.0
+      },
+      {
+        "date": "2026-07-01",
+        "price": 317.0
+      },
+      {
+        "date": "2026-07-02",
+        "price": 294.0
+      },
+      {
+        "date": "2026-07-03",
+        "price": 293.0
+      },
+      {
+        "date": "2026-07-06",
+        "price": 312.0
+      },
+      {
+        "date": "2026-07-07",
+        "price": 307.0
+      },
+      {
+        "date": "2026-07-08",
+        "price": 300.0
+      },
+      {
+        "date": "2026-07-09",
+        "price": 313.0
+      },
+      {
+        "date": "2026-07-10",
+        "price": 312.0
+      },
+      {
+        "date": "2026-07-13",
+        "price": 315.0
+      },
+      {
+        "date": "2026-07-14",
+        "price": 314.0
+      },
+      {
+        "date": "2026-07-15",
+        "price": 311.0
+      },
+      {
+        "date": "2026-07-16",
+        "price": 321.0
+      },
+      {
+        "date": "2026-07-20",
+        "price": 310.0
+      },
+      {
+        "date": "2026-07-21",
+        "price": 312.0
+      },
+      {
+        "date": "2026-07-22",
+        "price": 313.0
+      },
+      {
+        "date": "2026-07-23",
+        "price": 308.0
+      },
+      {
+        "date": "2026-07-24",
+        "price": 308.0
+      },
+      {
+        "date": "2026-07-27",
+        "price": 310.0
+      },
+      {
+        "date": "2026-07-28",
+        "price": 311.0
+      },
+      {
+        "date": "2026-07-29",
+        "price": 303.0
+      },
+      {
+        "date": "2026-07-30",
+        "price": 320.0
+      },
+      {
+        "date": "2026-07-31",
+        "price": 322.0
+      },
+      {
+        "date": "2026-08-03",
+        "price": 332.0
+      },
+      {
+        "date": "2026-08-04",
+        "price": 333.0
+      },
+      {
+        "date": "2026-08-05",
+        "price": 334.0
+      },
+      {
+        "date": "2026-08-06",
+        "price": 286.0
+      },
+      {
+        "date": "2026-08-07",
+        "price": 282.0
+      },
+      {
+        "date": "2026-08-10",
+        "price": 282.0
+      },
+      {
+        "date": "2026-08-11",
+        "price": 283.0
+      },
+      {
+        "date": "2026-08-12",
+        "price": 282.0
+      },
+      {
+        "date": "2026-08-13",
+        "price": 280.0
+      },
+      {
+        "date": "2026-08-14",
+        "price": 262.0
+      },
+      {
+        "date": "2026-08-18",
+        "price": 263.0
+      },
+      {
+        "date": "2026-08-19",
+        "price": 267.0
+      },
+      {
+        "date": "2026-08-20",
+        "price": 312.0
+      },
+      {
+        "date": "2026-08-21",
+        "price": 316.0
+      },
+      {
+        "date": "2026-08-24",
+        "price": 320.0
+      },
+      {
+        "date": "2026-08-25",
+        "price": 331.0
+      },
+      {
+        "date": "2026-08-26",
+        "price": 334.0
+      },
+      {
+        "date": "2026-08-27",
+        "price": 335.0
+      },
+      {
+        "date": "2026-08-28",
+        "price": 339.0
+      },
+      {
+        "date": "2026-08-31",
+        "price": 340.0
+      },
+      {
+        "date": "2026-09-01",
+        "price": 340.0
+      },
+      {
+        "date": "2026-09-02",
+        "price": 341.0
+      },
+      {
+        "date": "2026-09-03",
+        "price": 318.0
+      },
+      {
+        "date": "2026-09-04",
+        "price": 319.0
+      },
+      {
+        "date": "2026-09-07",
+        "price": 319.0
+      },
+      {
+        "date": "2026-09-08",
+        "price": 320.0
+      },
+      {
+        "date": "2026-09-09",
+        "price": 320.0
+      },
+      {
+        "date": "2026-09-10",
+        "price": 284.0
+      },
+      {
+        "date": "2026-09-11",
+        "price": 281.0
+      },
+      {
+        "date": "2026-09-14",
+        "price": 281.0
+      },
+      {
+        "date": "2026-09-15",
+        "price": 281.0
+      },
+      {
+        "date": "2026-09-16",
+        "price": 283.0
+      },
+      {
+        "date": "2026-09-17",
+        "price": 296.0
+      },
+      {
+        "date": "2026-09-18",
+        "price": 286.0
+      },
+      {
+        "date": "2026-09-21",
+        "price": 278.0
+      },
+      {
+        "date": "2026-09-22",
+        "price": 274.0
+      },
+      {
+        "date": "2026-09-23",
+        "price": 273.0
+      },
+      {
+        "date": "2026-09-28",
+        "price": 298.0
+      },
+      {
+        "date": "2026-09-29",
+        "price": 300.0
+      },
+      {
+        "date": "2026-09-30",
+        "price": 308.0
+      },
+      {
+        "date": "2026-10-01",
+        "price": 329.0
+      },
+      {
+        "date": "2026-10-02",
+        "price": 334.0
+      },
+      {
+        "date": "2026-10-06",
+        "price": 341.0
+      },
+      {
+        "date": "2026-10-07",
+        "price": 344.0
+      },
+      {
+        "date": "2026-10-08",
+        "price": 336.0
+      },
+      {
+        "date": "2026-10-12",
+        "price": 334.0
+      },
+      {
+        "date": "2026-10-13",
+        "price": 334.0
+      },
+      {
+        "date": "2026-10-14",
+        "price": 331.0
+      },
+      {
+        "date": "2026-10-15",
+        "price": 344.0
+      },
+      {
+        "date": "2026-10-16",
+        "price": 337.0
+      },
+      {
+        "date": "2026-10-19",
+        "price": 343.0
+      },
+      {
+        "date": "2026-10-20",
+        "price": 342.0
+      },
+      {
+        "date": "2026-10-21",
+        "price": 344.0
+      },
+      {
+        "date": "2026-10-22",
+        "price": 347.0
+      },
+      {
+        "date": "2026-10-23",
+        "price": 348.0
+      },
+      {
+        "date": "2026-10-26",
+        "price": 347.0
+      },
+      {
+        "date": "2026-10-27",
+        "price": 347.0
+      },
+      {
+        "date": "2026-10-28",
+        "price": 348.0
+      },
+      {
+        "date": "2026-10-29",
+        "price": 318.0
+      },
+      {
+        "date": "2026-10-30",
+        "price": 333.0
+      },
+      {
+        "date": "2026-11-02",
+        "price": 337.0
+      },
+      {
+        "date": "2026-11-03",
+        "price": 338.0
+      },
+      {
+        "date": "2026-11-04",
+        "price": 337.0
+      },
+      {
+        "date": "2026-11-05",
+        "price": 336.0
+      },
+      {
+        "date": "2026-11-06",
+        "price": 338.0
+      },
+      {
+        "date": "2026-11-09",
+        "price": 337.0
+      },
+      {
+        "date": "2026-11-10",
+        "price": 339.0
+      },
+      {
+        "date": "2026-11-11",
+        "price": 335.0
+      },
+      {
+        "date": "2026-11-12",
+        "price": 338.0
+      },
+      {
+        "date": "2026-11-13",
+        "price": 340.0
+      },
+      {
+        "date": "2026-11-16",
+        "price": 342.0
+      },
+      {
+        "date": "2026-11-17",
+        "price": 342.0
+      },
+      {
+        "date": "2026-11-18",
+        "price": 343.0
+      },
+      {
+        "date": "2026-11-19",
+        "price": 316.0
+      },
+      {
+        "date": "2026-11-20",
+        "price": 316.0
+      },
+      {
+        "date": "2026-11-23",
+        "price": 317.0
+      },
+      {
+        "date": "2026-11-24",
+        "price": 317.0
+      },
+      {
+        "date": "2026-11-25",
+        "price": 319.0
+      },
+      {
+        "date": "2026-11-26",
+        "price": 330.0
+      },
+      {
+        "date": "2026-11-27",
+        "price": 329.0
+      },
+      {
+        "date": "2026-11-30",
+        "price": 344.0
+      },
+      {
+        "date": "2026-12-01",
+        "price": 352.0
+      }
+    ]
+  },
+  "verification": {
+    "checked": 7,
+    "matched": 7,
+    "passed": true,
+    "failures": []
+  },
+  "writer": "LLMWriter",
+  "writing": {
+    "model": "openai:gpt-4.1-mini",
+    "rewrites": 0,
+    "fallback": true,
+    "error": "OpenAIAuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has expired. Create a new API key to continue.', 'type': 'invalid_request_error', 'code': 'expired_secret_key', 'param': None}, 'status': 401}"
+  },
+  "cause_search": {
+    "model": "openai:gpt-4.1-mini",
+    "searched": 3,
+    "found": 0,
+    "rejected": [],
+    "errors": [
+      "양파: OpenAIAuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has expired. Create a new API key to continue.', 'type': 'invalid_request_error', 'code': 'expired_secret_key', 'pa",
+      "애호박: OpenAIAuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has expired. Create a new API key to continue.', 'type': 'invalid_request_error', 'code': 'expired_secret_key', 'p",
+      "감자: OpenAIAuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has expired. Create a new API key to continue.', 'type': 'invalid_request_error', 'code': 'expired_secret_key', 'pa"
+    ]
+  },
+  "excluded_good_buys": [
+    {
+      "item": "양배추",
+      "change_1w_pct": -6.7,
+      "cheaper_days_pct": 79,
+      "vs_normal_pct": 10.8
+    },
+    {
+      "item": "상추",
+      "change_1w_pct": -3.5,
+      "cheaper_days_pct": 57,
+      "vs_normal_pct": 21.8
+    }
+  ],
+  "source": "KAMIS 소매가격(전국 평균)"
+}
