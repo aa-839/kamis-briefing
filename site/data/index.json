@@ -1,6 +1,15 @@
 {
   "briefings": [
     {
+      "date": "2026-12-02",
+      "headline": "양파가 일주일 새 18.9% 올랐습니다.",
+      "verified": true,
+      "is_mock": false,
+      "backfilled": false,
+      "generated_at": "2026-12-02T19:37:22+09:00",
+      "file": "2026-12-02.json"
+    },
+    {
       "date": "2026-12-01",
       "headline": "양파가 일주일 새 17.9% 올랐습니다.",
       "verified": true,
@@ -334,5 +343,5 @@
       "file": "2026-10-01.json"
     }
   ],
-  "updated_at": "2026-12-02T01:46:48+09:00"
+  "updated_at": "2026-12-02T19:37:22+09:00"
 }
