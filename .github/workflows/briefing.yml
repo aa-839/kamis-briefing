@@ -41,15 +41,11 @@ jobs:
         env:
           KAMIS_CERT_KEY: ${{ secrets.KAMIS_CERT_KEY }}
           KAMIS_CERT_ID: ${{ secrets.KAMIS_CERT_ID }}
-          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-          EXA_API_KEY: ${{ secrets.EXA_API_KEY }}  # 원인 찾기(뉴스 검색). 없으면 원인 없이 발행
-          BRIEF_MODEL: ${{ vars.BRIEF_MODEL }}
-          LANGSMITH_API_KEY: ${{ secrets.LANGSMITH_API_KEY }}
-          LANGSMITH_TRACING: ${{ secrets.LANGSMITH_API_KEY != '' && 'true' || 'false' }}
-          LANGSMITH_PROJECT: kamis-briefing
+        # 공모전이 끝나(2026-12) 유료 API(OpenAI 문장 작성, Exa 원인 찾기)를 끄고 템플릿 문장으로만 발행한다.
+        # KAMIS는 무료라 가격 브리핑은 계속 나온다. AI를 다시 켜려면 --writer template을 지우고
+        # OPENAI_API_KEY·EXA_API_KEY(·LANGSMITH_*) 환경변수를 되돌린다(git 기록 참고).
         run: >-
-          uv run --no-dev kamis-brief --out site/data
+          uv run --no-dev kamis-brief --out site/data --writer template
           ${{ github.event_name == 'schedule' && '--skip-existing' || '' }}
           ${{ inputs.date && format('--date {0}', inputs.date) || '' }}
 
